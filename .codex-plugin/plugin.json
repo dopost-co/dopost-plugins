@@ -1,7 +1,7 @@
 {
   "name": "dopost-chatgpt-marketplace",
-  "version": "1.0.2",
-  "description": "Plan, publish, manage, and analyze social media content from ChatGPT and Codex.",
+  "version": "1.1.0",
+  "description": "Publish social content and manage automations and Bio pages with dopost.",
   "author": {
     "name": "dopost",
     "email": "support@dopost.co",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "dopost",
     "shortDescription": "Plan and publish social posts",
-    "longDescription": "Connect your dopost account to plan, schedule, publish, and manage posts across your authorized social accounts. Review post and audience analytics, inspect platform limits, manage recurring content, and prepare permitted public-media downloads without leaving the conversation. Authenticated features require an existing dopost Creator, Pro or Agency account.",
+    "longDescription": "Connect your dopost account to plan, schedule, publish, and manage posts across your authorized social accounts. Review post and audience analytics, inspect platform limits, manage recurring content, automate eligible social replies, edit Bio page variants, and prepare permitted public-media downloads without leaving the conversation. Authenticated features require an existing dopost account with API access.",
     "developerName": "dopost",
     "category": "Productivity",
     "capabilities": [

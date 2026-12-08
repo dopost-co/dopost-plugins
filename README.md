@@ -28,7 +28,7 @@ connection through its OAuth flow. Sign in to dopost and review the requested
 access. Account connection, social-platform authorization, and billing are
 managed in dopost.
 
-Authenticated features require an existing dopost Creator, Pro or Agency account with
+Authenticated features require an existing dopost Creator, Pro, Growth or Agency account with
 API access. Publishing also requires a connected social account. Analytics
 require the `analytics:read` scope, an active paid plan, and available data.
 If analytics permission is missing, reauthorize the connection.
@@ -76,3 +76,7 @@ support and collection status.
 
 The plugin files are distributed under the [MIT license](LICENSE). Use of the
 dopost service is subject to its terms of service.
+
+### Automations and Bio page
+
+The included `dopost-automations` and `dopost-bio-page` skills explain platform options, templates, post targeting, variants and publishing. Reauthorize OAuth to grant the new scopes and select the optional management permissions when offered. Automation activation and Bio publication are separate actions that the agent previews for approval.
